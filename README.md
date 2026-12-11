@@ -1,7 +1,6 @@
 # 🧠 NeuralRAG — Enterprise Deep Learning RAG System
 
 > **Course**: Deep Learning Models (DLM) | Advanced RAG with Neural Architectures  
-> **Team**: Pratiyush · Neeraj · Krishna · Adit · Soham
 
 ---
 
@@ -183,12 +182,4 @@ api_keys:
 
 ---
 
-## 📝 Contributors
 
-| Name | Role |
-|------|------|
-| Pratiyush | Project Lead · Backend Architecture · Session Storage System |
-| Neeraj | Evaluation Pipeline · RAGAS Metrics · Benchmarking |
-| Krishna | Frontend UI · Query Interface · Multilingual Support |
-| Adit | Document Ingestion · Chunking Strategies · Data Pipeline |
-| Soham | Testing · Integration · Deployment · Documentation |
