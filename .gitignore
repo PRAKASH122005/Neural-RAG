@@ -22,12 +22,16 @@ ENV/
 .env
 .env.local
 .env.*.local
-configs/config.yaml          # Contains API keys — copy from config.example.yaml
+# Contains API keys — copy from config.example.yaml
+configs/config.yaml
 configs/*.secret.yaml
 
 # ─── Data & Databases (too large for Git) ────────────────────────────────────
-data/chroma_db/              # ChromaDB vector store — regenerate by ingesting docs
-data/documents/              # Raw uploaded documents — don't commit user data
+# ChromaDB vector stores — regenerate by ingesting docs
+data/chroma_db/
+backend/data/chroma_db/
+# Raw uploaded documents — don't commit user data
+data/documents/
 data/evaluation/test_qa.json
 evaluation/results/
 
